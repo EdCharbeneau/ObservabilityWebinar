@@ -1,5 +1,5 @@
-using System.ClientModel;
-using System.ComponentModel;
+using Azure;
+using Azure.AI.OpenAI;
 using Microsoft.Agents.AI;
 using Microsoft.Agents.AI.DevUI;
 using Microsoft.Agents.AI.Hosting;
@@ -7,21 +7,28 @@ using Microsoft.Agents.AI.Workflows;
 using Microsoft.Extensions.AI;
 using OpenAI;
 using OpenAI.Chat;
+using System.ClientModel;
+using System.ComponentModel;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// You will need to set the endpoint to your own value
-// You can do this using Visual Studio's "Manage User Secrets" UI, or on the command line:
-//   cd this-project-directory
-//   dotnet user-secrets set AzureOpenAI:Endpoint https://YOUR-DEPLOYMENT-NAME.openai.azure.com
-//   dotnet user-secrets set AzureOpenAI:Key YOUR-API-KEY
-var azureOpenAIEndpoint = new Uri(new Uri(builder.Configuration["AzureOpenAI:Endpoint"] ?? throw new InvalidOperationException("Missing configuration: AzureOpenAI:Endpoint")), "/openai/v1");
+var endpoint = builder.Configuration["Chat:AzureOpenAI:Endpoint"] ?? throw new InvalidOperationException("Missing configuration: Endpoint. See the README for details.");
 
-var chatClient = new ChatClient(
-        "gpt-4o-mini",
-        new ApiKeyCredential(builder.Configuration["AzureOpenAI:Key"] ?? throw new InvalidOperationException("Missing configuration: AzureOpenAI:Key")),
-        new OpenAIClientOptions { Endpoint = azureOpenAIEndpoint })
-    .AsIChatClient();
+//  The API Key for your provider
+var apikey = builder.Configuration["Chat:AzureOpenAI:Key"] ?? throw new InvalidOperationException("Missing configuration: ApiKey. See the README for details.");
+
+string model = "gpt-4o-mini";
+
+var client = new AzureOpenAIClient(
+        new Uri(endpoint),
+        new AzureKeyCredential(apikey)
+    );
+
+// Setup IChatClient here
+IChatClient chatClient = client.GetChatClient(model).AsIChatClient()
+    //.AddObservability(options => options = observabilityOptions
+    //)
+    ;
 
 builder.Services.AddChatClient(chatClient);
 
