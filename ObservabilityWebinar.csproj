@@ -16,6 +16,7 @@
     <PackageReference Include="Microsoft.Agents.AI.Hosting.OpenAI" Version="1.3.0-alpha.260423.1" />
     <PackageReference Include="Microsoft.Agents.AI.OpenAI" Version="1.3.0" />
     <PackageReference Include="Microsoft.Agents.AI.Workflows" Version="1.3.0" />
+    <PackageReference Include="Progress.Observability.Instrumentation" Version="1.2.4" />
     <PackageReference Include="OpenTelemetry.Api" Version="1.15.3" />
   </ItemGroup>
 
