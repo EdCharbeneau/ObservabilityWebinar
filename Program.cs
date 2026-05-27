@@ -45,24 +45,10 @@ IChatClient chatClient = client.GetChatClient(model).AsIChatClient()
 
 builder.Services.AddChatClient(chatClient);
 
-builder.AddAIAgent("writer", "You write short stories (300 words or less) about the specified topic.");
-
-builder.AddAIAgent("editor", (sp, key) => new ChatClientAgent(
-    chatClient,
-    name: key,
-    instructions: "You edit short stories to improve grammar and style, ensuring the stories are less than 300 words. Once finished editing, you select a title and format the story for publishing.",
-    tools: new List<AITool>() { AIFunctionFactory.Create(FormatStory) }.AddToolObservability()
-));
-
-builder.AddWorkflow("publisher", (sp, key) => AgentWorkflowBuilder.BuildSequential(
-    workflowName: key,
-    agents:
-    [
-        sp.GetRequiredKeyedService<AIAgent>("writer"),
-        sp.GetRequiredKeyedService<AIAgent>("editor")
-    ]
-)).AddAsAIAgent("publisher");
-
+builder.AddEstimatorAgent(chatClient);
+builder.AddGitHubIssueSummarizerAgent(chatClient);
+await builder.AddPlaywrightSummarizerAgent(chatClient);
+builder.AddPlannerWorkflow();
 // Register services for OpenAI responses and conversations (also required for DevUI)
 builder.Services.AddOpenAIResponses();
 builder.Services.AddOpenAIConversations();

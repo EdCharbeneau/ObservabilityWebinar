@@ -1,0 +1,540 @@
+- generic [active] [ref=e1]:
+  - complementary [ref=e2]:
+    - paragraph [ref=e3]:
+      - text: "AI Observability Webinar: How to Trace and Debug AI Systems With Confidence."
+      - link "Join us on May 28." [ref=e4] [cursor=pointer]:
+        - /url: https://www.telerik.com/webinars/progress-telerik/ai-observability
+      - link:
+        - /url: https://www.telerik.com/webinars/progress-telerik/ai-observability
+  - generic [ref=e5]:
+    - navigation [ref=e6]:
+      - generic [ref=e8]:
+        - figure [ref=e9]:
+          - link "skip navigation" [ref=e10] [cursor=pointer]:
+            - /url: "#skip-to-content"
+          - link "Go to Homepage" [ref=e11] [cursor=pointer]:
+            - /url: /
+            - img [ref=e12]
+        - list [ref=e19]:
+          - listitem [ref=e20]:
+            - button "Product Navigation" [ref=e21]: All Products
+        - generic [ref=e23]:
+          - list [ref=e24]:
+            - listitem [ref=e25]:
+              - link "Demos" [ref=e26] [cursor=pointer]:
+                - /url: /support/demos
+            - listitem [ref=e27]:
+              - link "Blogs" [ref=e28] [cursor=pointer]:
+                - /url: /blogs
+            - listitem [ref=e29]:
+              - link "Docs & Support" [ref=e30] [cursor=pointer]:
+                - /url: /support
+            - listitem [ref=e31]:
+              - link "Pricing" [ref=e32] [cursor=pointer]:
+                - /url: /purchase.aspx
+          - list [ref=e33]:
+            - listitem [ref=e34]:
+              - link "Search" [ref=e35] [cursor=pointer]:
+                - /url: /search
+                - img [ref=e36]
+            - listitem [ref=e38]:
+              - link "Shopping cart" [ref=e39] [cursor=pointer]:
+                - /url: https://store.progress.com/shopping-cart
+                - img [ref=e40]
+            - listitem [ref=e42]:
+              - link "Your Account" [ref=e43] [cursor=pointer]:
+                - /url: /account
+                - img [ref=e44]
+            - listitem [ref=e46]:
+              - link "Contact Us" [ref=e47] [cursor=pointer]:
+                - /url: /contact
+                - img [ref=e48]
+            - listitem [ref=e50]:
+              - link "Get A Free Trial" [ref=e51] [cursor=pointer]:
+                - /url: /download
+    - generic [ref=e52]:
+      - generic:
+        - img
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - text: Unprecedented Productivity with Telerik and Kendo UI
+          - link "MCP Servers" [ref=e55] [cursor=pointer]:
+            - /url: /mcp-servers
+        - heading "Modern UI Made Easy" [level=1] [ref=e56]
+        - paragraph [ref=e57]:
+          - text: Build feature-rich, modern experiences for Web, Cross-Platform, Mobile and Desktop, faster
+          - text: than ever with AI-powered Telerik and Kendo UI component libraries.
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - link "Download DevCraft Trial" [ref=e60] [cursor=pointer]:
+              - /url: /try/devcraft-ultimate
+            - paragraph [ref=e61]: DevCraft includes all Telerik .NET and Kendo UI JavaScript components, Embedded Reporting and productivity tools.
+          - link "Demos" [ref=e63] [cursor=pointer]:
+            - /url: /support/demos
+      - generic [ref=e65]:
+        - img "corgi-power" [ref=e68]
+        - img "bubble-plot" [ref=e69]
+        - img "calendar-widget" [ref=e70]
+        - img "50%-progress" [ref=e71]
+        - button:
+          - img
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - heading "UI Components" [level=2] [ref=e77]
+            - button "expand Web Components" [ref=e78] [cursor=pointer]:
+              - generic:
+                - generic:
+                  - img "Web components small image"
+                - heading "Web Components" [level=3]:
+                  - text: Web
+                  - text: Components
+                - generic:
+                  - img "Ninja and Kendoka Web Components"
+          - button "expand Desktop Components" [ref=e80] [cursor=pointer]:
+            - generic:
+              - generic:
+                - img "Desktop Components small Image"
+              - heading "Desktop Components" [level=3]:
+                - text: Desktop
+                - text: Components
+              - generic:
+                - img "Ninja Desktop Components"
+          - button "expand Mobile Components" [ref=e82] [cursor=pointer]:
+            - generic:
+              - generic:
+                - img "Mobile Components small image"
+              - heading "Mobile Components" [level=3]:
+                - text: Mobile
+                - text: Components
+              - generic:
+                - img "Ninja Mobile Components Desktop"
+          - generic [ref=e83]:
+            - heading "Developer Solutions" [level=2] [ref=e85]
+            - button "expand AI Tools" [ref=e86] [cursor=pointer]:
+              - generic:
+                - generic:
+                  - img "AI Tools"
+                - heading "AI Tools" [level=3]
+                - generic:
+                  - img "Ai Tools Collapsed"
+          - button "expand Reporting & Dashboards" [ref=e88] [cursor=pointer]:
+            - generic:
+              - generic:
+                - img "Reporting & Dashboards small image"
+              - heading "Reporting & Dashboards" [level=3]:
+                - text: Reporting &
+                - text: Dashboards
+              - generic:
+                - img "Ninja Reporting & Dashboards"
+          - button "expand Testing & Debugging" [ref=e90] [cursor=pointer]:
+            - generic:
+              - generic:
+                - img "Testing & Debugging small image"
+              - heading "Testing & Debugging" [level=3]:
+                - text: Testing &
+                - text: Debugging
+              - generic:
+                - img "Testing & Debugging collapsed"
+        - heading "Product Bundles" [level=2] [ref=e91]
+        - generic [ref=e92]:
+          - generic [ref=e95]:
+            - img "DevCraft Bundle" [ref=e97]
+            - generic [ref=e98]:
+              - heading "Telerik® DevCraft" [level=3] [ref=e99]
+              - paragraph [ref=e100]: .NET controls, Kendo UI JavaScript components, embedded reporting, automated testing and productivity tools.
+              - link "More about DevCraft" [ref=e101] [cursor=pointer]:
+                - /url: /devcraft
+          - generic [ref=e104]:
+            - img "Kendo UI" [ref=e106]
+            - generic [ref=e107]:
+              - heading "Kendo UI®" [level=3] [ref=e108]
+              - paragraph [ref=e109]:
+                - text: UI components for JavaScript frameworks including
+                - text: jQuery, Angular, React, and Vue.
+              - link "More about Kendo UI" [ref=e110] [cursor=pointer]:
+                - /url: /kendo-ui
+        - generic [ref=e112]:
+          - heading "Build Better Business Apps Faster with AI" [level=2] [ref=e113]
+          - paragraph [ref=e114]: "Supercharge Telerik and Kendo UI: generate production-ready components or entire layouts from plain-language prompts, and plug in AI-ready UI for modern app features."
+        - generic [ref=e115]:
+          - generic [ref=e117]:
+            - img "Icon-MCP" [ref=e119]
+            - generic [ref=e120]:
+              - link "MCP Servers for Developer Productivity" [ref=e121] [cursor=pointer]:
+                - /url: /mcp-servers
+              - paragraph [ref=e122]: AI tools that know Telerik and Kendo UI and help you build clean, styled UI with a single prompt.
+          - generic [ref=e124]:
+            - img "Icon-AI Components" [ref=e126]
+            - generic [ref=e127]:
+              - link "AI Interface Components" [ref=e128] [cursor=pointer]:
+                - /url: /ai-components
+              - paragraph [ref=e129]: Browse our catalogue of components available for all the most used frameworks and easily plug-in AI UI into your project.
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - generic:
+              - generic [ref=e133]:
+                - img [ref=e134]
+                - generic [ref=e140]:
+                  - generic [ref=e141]: Latest News
+                  - generic [ref=e142]:
+                    - text: Meet the
+                    - link [ref=e143] [cursor=pointer]:
+                      - /url: /blogs/turn-prompts-pages-telerik-agentic-ui-generator
+                      - text: Telerik Agentic AI UI Generator
+                    - text: — the fastest way to turn prompts into fully designed, production-ready pages. Five specialized AI tools — for layout, components, styling, icons and full-page generation — work in an orchestrated flow to deliver clean code, on-brand themes and enterprise-ready UIs in seconds. It’s an orchestration-first approach that handles the repetitive work for you, so teams can ship polished screens faster and focus on real product logic.
+              - generic [ref=e145]:
+                - img [ref=e146]
+                - generic [ref=e152]:
+                  - generic [ref=e153]: Latest News
+                  - generic [ref=e154]:
+                    - text: "Check out our latest release:"
+                    - link "Telerik and Kendo UI 2026 Q1" [ref=e155] [cursor=pointer]:
+                      - /url: /support/whats-new
+                    - text: brings new agentic tools for document processing workflows, improved accessibility in MCP tools and a new set of AI‑ready UI components. Bring intelligence directly into your applications using the same .NET and JavaScript components you already rely on.
+              - generic [ref=e157]:
+                - img [ref=e158]
+                - generic [ref=e164]:
+                  - generic [ref=e165]: Latest News
+                  - generic [ref=e166]:
+                    - text: Meet the
+                    - link [ref=e167] [cursor=pointer]:
+                      - /url: /blogs/turn-prompts-pages-telerik-agentic-ui-generator
+                      - text: Telerik Agentic AI UI Generator
+                    - text: — the fastest way to turn prompts into fully designed, production-ready pages. Five specialized AI tools — for layout, components, styling, icons and full-page generation — work in an orchestrated flow to deliver clean code, on-brand themes and enterprise-ready UIs in seconds. It’s an orchestration-first approach that handles the repetitive work for you, so teams can ship polished screens faster and focus on real product logic.
+              - generic [ref=e169]:
+                - img [ref=e170]
+                - generic [ref=e176]:
+                  - generic [ref=e177]: Latest News
+                  - generic [ref=e178]:
+                    - text: "Check out our latest release:"
+                    - link [ref=e179] [cursor=pointer]:
+                      - /url: /support/whats-new
+                      - text: Telerik and Kendo UI 2026 Q1
+                    - text: brings new agentic tools for document processing workflows, improved accessibility in MCP tools and a new set of AI‑ready UI components. Bring intelligence directly into your applications using the same .NET and JavaScript components you already rely on.
+          - generic [ref=e180]:
+            - link "selected" [ref=e181] [cursor=pointer]:
+              - /url: "#slide-1"
+            - link "Go to tab 2" [ref=e182] [cursor=pointer]:
+              - /url: "#slide-2"
+        - generic [ref=e185]:
+          - list [ref=e187]:
+            - listitem [ref=e188]: Feature-rich UI components for all .NET and JavaScript frameworks
+          - list [ref=e190]:
+            - listitem [ref=e191]: Professionally designed components and themes for beautiful, engaging and always modern apps
+          - list [ref=e193]:
+            - listitem [ref=e194]: Industry leading support delivered from the engineers who built the product
+        - generic [ref=e195]:
+          - list [ref=e197]:
+            - listitem [ref=e198]: AI Coding Assistants for ultimate developer productivity
+          - list [ref=e200]:
+            - listitem [ref=e201]: Performance, accessibility, localization and security guaranteed
+          - list [ref=e203]:
+            - listitem [ref=e204]: Continuous innovation to cover your needs today and tomorrow
+        - link "Explore DevCraft Bundles" [ref=e205] [cursor=pointer]:
+          - /url: /devcraft
+        - generic [ref=e206]:
+          - generic [ref=e207]:
+            - img "Nasa" [ref=e208]
+            - img "microsoft" [ref=e209]
+            - img "fox" [ref=e210]
+          - generic [ref=e211]:
+            - img "samsung" [ref=e212]
+            - img "ibm" [ref=e213]
+          - generic [ref=e214]:
+            - img "continental airlines" [ref=e215]
+            - img "volvo" [ref=e216]
+    - generic [ref=e218]:
+      - heading "Your Success is Our Success" [level=2] [ref=e219]
+      - generic [ref=e220]:
+        - generic [ref=e221]:
+          - heading "Challenge" [level=3] [ref=e222]:
+            - button "Challenge" [ref=e223] [cursor=pointer]
+          - paragraph [ref=e224]: The demand for better user experiences continues to grow, while the time you have to develop a high quality, modern and engaging application continues to shrink. Stop sweating over UI and focus on the parts of the application where you can truly make a difference.
+        - generic [ref=e225] [cursor=pointer]:
+          - heading "Partnership and Community" [level=3] [ref=e226]:
+            - button "Partnership and Community" [ref=e227]
+          - paragraph [ref=e228]: Like you, we are developers. Our purpose in life is to make developers superheroes by enabling you to deliver more than expected, faster than expected. For nearly two decades, we have been partnering with our community of over four million developers to help cut down on development time, increase productivity, and make it easy to embrace the latest technologies and user experience trends.
+        - generic [ref=e229] [cursor=pointer]:
+          - heading "Deliver More Than Expected" [level=3] [ref=e230]:
+            - button "Deliver More Than Expected" [ref=e231]
+          - paragraph [ref=e232]:
+            - text: By using the modern, feature-rich and professionally designed UI components from Telerik and Kendo UI, you will be armed with everything you need to deliver outstanding web, mobile and desktop experiences in less time.
+            - text: With the backing of our legendary technical support, provided directly by the developers who build the products, you can be confident that you have the best partner to rely on in your journey.
+      - generic "animated graphic" [ref=e233]:
+        - generic [ref=e234]:
+          - link "Pause":
+            - /url: javascript:void(0);
+            - img "Stop Animation" [ref=e235] [cursor=pointer]
+      - generic [ref=e236]:
+        - link "Explore our Portfolio" [ref=e238] [cursor=pointer]:
+          - /url: /all-products
+        - link "See pricing" [ref=e240] [cursor=pointer]:
+          - /url: /purchase.aspx
+    - generic [ref=e244]:
+      - generic [ref=e245]:
+        - heading "Awards" [level=2] [ref=e246]
+        - paragraph [ref=e247]: Greatness—it’s one thing to say you have it, but it means more when others recognize it. Progress Telerik is proud to hold the following industry awards.
+      - generic [ref=e249]:
+        - link "G2 Leader Enterprise Spring 2026 G2 Leader Enterprise 2026" [ref=e251] [cursor=pointer]:
+          - /url: https://www.g2.com/reports/enterprise-grid-report-for-component-libraries-spring-2026.embed?featured=progress-telerik&secure%5Bgated_consumer%5D=dc814e3a-501b-4e12-9328-40320e0dd8e7&secure%5Btoken%5D=b9de453067e5702145c4668dceb9ae4cea77b754f3fdcd12bed6f7ab8f01527c&utm_campaign=gate-2233294
+          - img "G2 Leader Enterprise Spring 2026" [ref=e252]
+          - paragraph [ref=e253]: G2 Leader Enterprise 2026
+        - link "G2 Easiest to do Business With Spring 2026 G2 Easiest to do Business With Spring 2026" [ref=e255] [cursor=pointer]:
+          - /url: https://www.g2.com/products/progress-telerik/reviews
+          - img "G2 Easiest to do Business With Spring 2026" [ref=e256]
+          - paragraph [ref=e257]: G2 Easiest to do Business With Spring 2026
+        - link "G2 Users Love Us G2 Users Love Us" [ref=e259] [cursor=pointer]:
+          - /url: https://www.g2.com/products/progress-telerik/reviews?utm_source=rewards-badge
+          - img "G2 Users Love Us" [ref=e260]
+          - paragraph [ref=e261]: G2 Users Love Us
+        - link "G2 EMEA Regional Leader Spring 2026 G2 EMEA Regional Leader Spring 2026" [ref=e263] [cursor=pointer]:
+          - /url: https://www.g2.com/products/progress-telerik/reviews
+          - img "G2 EMEA Regional Leader Spring 2026" [ref=e264]
+          - paragraph [ref=e265]: G2 EMEA Regional Leader Spring 2026
+        - generic [ref=e266]:
+          - img "Progress included in Three Gartner Magic Quadrants" [ref=e267]
+          - paragraph [ref=e268]: Progress included in Three Gartner Magic Quadrants
+        - generic [ref=e269]:
+          - img "Telerik is the Winner of 2 Forbes Business Awards" [ref=e270]
+          - paragraph [ref=e271]: Telerik is the Winner of 2 Forbes Business Awards
+    - generic [ref=e275]:
+      - generic [ref=e277]: 275K+ customers
+      - generic [ref=e279]: 3.5M+ developers
+      - generic [ref=e281]: 400+ awards
+    - generic [ref=e283]:
+      - heading "What Developers Say" [level=2] [ref=e284]
+      - generic [ref=e285]:
+        - generic [ref=e286]:
+          - blockquote "selected" [ref=e287]:
+            - paragraph [ref=e289]: Using Telerik UI, we were able to boost our speed to production by over 50%. The ability to create rich, interactive UI's without the hassle of rolling our own controls has been incredibly valuable. It should also be noted that Telerik's online documentation is rich with examples, tutorials, and real-working demos. When using competing products, I found their example's to be demo-ware, and not as easily converted to actual production-ready solutions.
+            - generic [ref=e291]:
+              - generic [ref=e292]: Jerry Sevier
+              - generic [ref=e293]: Enterprise Architect, Chaparral Energy
+          - button "Previous slide" [ref=e294] [cursor=pointer]
+          - button "Next slide" [ref=e295] [cursor=pointer]
+        - generic [ref=e296]:
+          - link "selected" [ref=e297] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - link "Go to tab 2" [ref=e298] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - link "Go to tab 3" [ref=e299] [cursor=pointer]:
+            - /url: javascript:void(0)
+    - generic [ref=e301]:
+      - heading "News & Updates" [level=2] [ref=e302]
+      - generic [ref=e303]:
+        - generic [ref=e305]:
+          - generic [ref=e307]:
+            - img "The Telerik and Kendo UI 2025 Q4 Release Is Here—See What's New!"
+          - generic [ref=e308]:
+            - generic [ref=e309]: Release
+            - heading "The Telerik and Kendo UI 2026 Q1 Release Is Here—See What’s New!" [level=2] [ref=e310]:
+              - link "The Telerik and Kendo UI 2026 Q1 Release Is Here—See What’s New!" [ref=e311] [cursor=pointer]:
+                - /url: https://www.telerik.com/blogs/next-productivity-leap-telerik-kendo-ui-2026-q1-release
+        - generic [ref=e313]:
+          - generic [ref=e315]:
+            - 'img "Turn Prompts into Pages: Telerik Agentic AI UI Generator"'
+          - generic [ref=e316]:
+            - generic [ref=e317]: Blogpost
+            - 'heading "Turn Prompts into Pages: Telerik Agentic AI UI Generator" [level=2] [ref=e318]':
+              - 'link "Turn Prompts into Pages: Telerik Agentic AI UI Generator" [ref=e319] [cursor=pointer]':
+                - /url: /blogs/turn-prompts-pages-telerik-agentic-ui-generator
+        - generic [ref=e321]:
+          - generic [ref=e323]:
+            - img "Using Fiddler Everywhere with gRPC and .NET Core Clients"
+          - generic [ref=e324]:
+            - generic [ref=e325]: Blogpost
+            - heading "Using Fiddler Everywhere with gRPC and .NET Core Clients" [level=2] [ref=e326]:
+              - link "Using Fiddler Everywhere with gRPC and .NET Core Clients" [ref=e327] [cursor=pointer]:
+                - /url: https://www.telerik.com/blogs/using-fiddler-everywhere-grpc-services-net-core-clients
+      - link "Check out our Blogs" [ref=e330] [cursor=pointer]:
+        - /url: /blogs
+    - contentinfo [ref=e331]:
+      - generic [ref=e332]:
+        - generic [ref=e333]:
+          - generic [ref=e334]:
+            - generic [ref=e335]:
+              - generic [ref=e336]: Complete .NET Toolbox
+              - link "Telerik DevCraft" [ref=e337] [cursor=pointer]:
+                - /url: /devcraft
+            - generic [ref=e338]:
+              - generic [ref=e339]: Complete JavaScript Toolbox
+              - link "Kendo UI" [ref=e340] [cursor=pointer]:
+                - /url: /kendo-ui
+            - generic [ref=e341]:
+              - generic [ref=e342]: Complete AI Toolbox
+              - link "MCP Servers" [ref=e343] [cursor=pointer]:
+                - /url: /mcp-servers
+              - link "AI-Ready Components" [ref=e344] [cursor=pointer]:
+                - /url: /ai-components
+          - generic [ref=e346]:
+            - generic [ref=e347]:
+              - generic [ref=e348]: Get Products
+              - list [ref=e349]:
+                - listitem [ref=e350]:
+                  - link "Free Trials" [ref=e351] [cursor=pointer]:
+                    - /url: /download
+                - listitem [ref=e352]:
+                  - link "Pricing" [ref=e353] [cursor=pointer]:
+                    - /url: /purchase.aspx
+            - generic [ref=e354]:
+              - generic [ref=e355]: Resources
+              - list [ref=e356]:
+                - listitem [ref=e357]:
+                  - link "Developer Experience Hub" [ref=e358] [cursor=pointer]:
+                    - /url: /developer
+                - listitem [ref=e359]:
+                  - link "Demos" [ref=e360] [cursor=pointer]:
+                    - /url: /support/demos
+                - listitem [ref=e361]:
+                  - link "Documentation" [ref=e362] [cursor=pointer]:
+                    - /url: /documentation
+                - listitem [ref=e363]:
+                  - link "Release History" [ref=e364] [cursor=pointer]:
+                    - /url: /support/whats-new/release-history
+                - listitem [ref=e365]:
+                  - link "Forums" [ref=e366] [cursor=pointer]:
+                    - /url: /forums
+                - listitem [ref=e367]:
+                  - link "Blogs" [ref=e368] [cursor=pointer]:
+                    - /url: /blogs
+                - listitem [ref=e369]:
+                  - link "Webinars" [ref=e370] [cursor=pointer]:
+                    - /url: /webinars
+                - listitem [ref=e371]:
+                  - link "Professional Services" [ref=e372] [cursor=pointer]:
+                    - /url: /services
+                - listitem [ref=e373]:
+                  - link "Partners" [ref=e374] [cursor=pointer]:
+                    - /url: https://www.progress.com/partners/partner-locator?Products=KendoUI+and+Telerik
+                - listitem [ref=e375]:
+                  - link "Virtual Classroom" [ref=e376] [cursor=pointer]:
+                    - /url: /support/video-courses
+                - listitem [ref=e377]:
+                  - link "Events" [ref=e378] [cursor=pointer]:
+                    - /url: https://www.progress.com/events
+                - listitem [ref=e379]:
+                  - link "FAQs" [ref=e380] [cursor=pointer]:
+                    - /url: /faqs
+            - generic [ref=e381]:
+              - generic [ref=e382]: Recognition
+              - list [ref=e383]:
+                - listitem [ref=e384]:
+                  - link "Success Stories" [ref=e385] [cursor=pointer]:
+                    - /url: /about/success-stories
+                - listitem [ref=e386]:
+                  - link "Testimonials" [ref=e387] [cursor=pointer]:
+                    - /url: /about/testimonials
+            - generic [ref=e388]:
+              - generic [ref=e389]: Get in touch
+              - list [ref=e390]:
+                - listitem [ref=e391]:
+                  - link "Contact Us" [ref=e392] [cursor=pointer]:
+                    - /url: /contact
+                - listitem [ref=e393]:
+                  - list [ref=e394]:
+                    - listitem [ref=e395]:
+                      - 'link "USA: +1 888 679 0442" [ref=e396] [cursor=pointer]':
+                        - /url: tel:+18886790442
+                    - listitem [ref=e397]:
+                      - 'link "UK: +44 13 4483 8186" [ref=e398] [cursor=pointer]':
+                        - /url: tel:+441344838186
+                    - listitem [ref=e399]:
+                      - 'link "India: +91 406 9019447" [ref=e400] [cursor=pointer]':
+                        - /url: tel:+914069019447
+                    - listitem [ref=e401]:
+                      - 'link "Bulgaria: +359 2 8099850" [ref=e402] [cursor=pointer]':
+                        - /url: tel:+35928099850
+                    - listitem [ref=e403]:
+                      - 'link "Australia: +61 3 7068 8610" [ref=e404] [cursor=pointer]':
+                        - /url: tel:+61370688610
+                - listitem [ref=e405]:
+                  - list [ref=e406]:
+                    - listitem [ref=e407]:
+                      - link "105k+" [ref=e408] [cursor=pointer]:
+                        - /url: https://www.facebook.com/TelerikandKendoUI
+                        - img [ref=e409]
+                        - generic [ref=e411]: 105k+
+                    - listitem [ref=e412]:
+                      - link "50k+" [ref=e413] [cursor=pointer]:
+                        - /url: https://x.com/telerik
+                        - img [ref=e414]
+                        - generic [ref=e416]: 50k+
+                    - listitem [ref=e417]:
+                      - link "17k+" [ref=e418] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/telerik
+                        - img [ref=e419]
+                        - generic [ref=e421]: 17k+
+                    - listitem [ref=e422]:
+                      - link "4k+" [ref=e423] [cursor=pointer]:
+                        - /url: https://www.twitch.tv/codeitlive
+                        - img [ref=e424]
+                        - generic [ref=e426]: 4k+
+                    - listitem [ref=e427]:
+                      - link "14k+" [ref=e428] [cursor=pointer]:
+                        - /url: https://www.youtube.com/c/telerik
+                        - img [ref=e429]
+                        - generic [ref=e431]: 14k+
+                    - listitem [ref=e432]:
+                      - link "GitHub" [ref=e433] [cursor=pointer]:
+                        - /url: https://github.com/telerik
+                        - img [ref=e434]
+                    - listitem [ref=e436]:
+                      - link "Discord" [ref=e437] [cursor=pointer]:
+                        - /url: https://discord.gg/pQXvHhjb7e
+                        - img [ref=e438]
+        - link "Go to Progress.com" [ref=e442] [cursor=pointer]:
+          - /url: https://www.progress.com
+          - img [ref=e443]
+        - generic [ref=e446]:
+          - paragraph [ref=e448]: Telerik and Kendo UI are part of Progress product portfolio. Progress is the leading provider of application development and digital experience technologies.
+          - list [ref=e451]:
+            - listitem [ref=e452]:
+              - link "Company" [ref=e453] [cursor=pointer]:
+                - /url: https://www.progress.com/company
+            - listitem [ref=e454]:
+              - link "Technology" [ref=e455] [cursor=pointer]:
+                - /url: https://www.progress.com/products
+            - listitem [ref=e456]:
+              - link "Awards" [ref=e457] [cursor=pointer]:
+                - /url: https://www.progress.com/company/awards
+            - listitem [ref=e458]:
+              - link "Press Releases" [ref=e459] [cursor=pointer]:
+                - /url: https://investors.progress.com/press-releases
+            - listitem [ref=e460]:
+              - link "Media Coverage" [ref=e461] [cursor=pointer]:
+                - /url: https://www.progress.com/company/press-coverage
+            - listitem [ref=e462]:
+              - link "Careers" [ref=e463] [cursor=pointer]:
+                - /url: https://www.progress.com/company/careers
+            - listitem [ref=e464]:
+              - link "Offices" [ref=e465] [cursor=pointer]:
+                - /url: https://www.progress.com/company/offices
+        - generic [ref=e466]:
+          - generic [ref=e467]:
+            - paragraph [ref=e468]: Copyright © 2026 Progress Software Corporation and/or its subsidiaries or affiliates. All Rights Reserved.
+            - paragraph [ref=e469]:
+              - text: Progress and certain product names used herein are trademarks or registered trademarks of Progress Software Corporation and/or one of its subsidiaries or affiliates in the U.S. and/or other countries. See
+              - link "Trademarks" [ref=e470] [cursor=pointer]:
+                - /url: https://www.progress.com/legal/trademarks
+              - text: for appropriate markings. All rights in any other trademarks contained herein are reserved by their respective owners and their inclusion does not imply an endorsement, affiliation, or sponsorship as between Progress and the respective owners.
+          - generic [ref=e471]:
+            - list [ref=e472]:
+              - listitem [ref=e473]:
+                - link "Terms of Use" [ref=e474] [cursor=pointer]:
+                  - /url: /about/terms-of-use
+              - listitem [ref=e475]:
+                - link "Site Feedback" [ref=e476] [cursor=pointer]:
+                  - /url: /feedback
+              - listitem [ref=e477]:
+                - link "Privacy Center" [ref=e478] [cursor=pointer]:
+                  - /url: https://www.progress.com/legal/privacy-center
+              - listitem [ref=e479]:
+                - link "Trust Center" [ref=e480] [cursor=pointer]:
+                  - /url: https://www.progress.com/trust-center
+            - link "Do Not Sell or Share My Personal Information" [ref=e482] [cursor=pointer]:
+              - /url: https://forms.progress.com/ccpa-subscription
+            - paragraph [ref=e483]:
+              - text: Powered by
+              - link "Progress Sitefinity" [ref=e484] [cursor=pointer]:
+                - /url: https://www.progress.com/sitefinity-cms

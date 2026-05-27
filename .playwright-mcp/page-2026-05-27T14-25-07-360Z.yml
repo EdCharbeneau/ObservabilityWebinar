@@ -1,0 +1,269 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e4]:
+      - figure [ref=e5]:
+        - link "skip navigation" [ref=e6] [cursor=pointer]:
+          - /url: "#skip-to-content"
+        - link "Go to Homepage" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img [ref=e8]
+      - list [ref=e15]:
+        - listitem [ref=e16]:
+          - button "Product Navigation" [ref=e17]: All Products
+      - generic [ref=e19]:
+        - list [ref=e20]:
+          - listitem [ref=e21]:
+            - link "Demos" [ref=e22] [cursor=pointer]:
+              - /url: /support/demos
+          - listitem [ref=e23]:
+            - link "Blogs" [ref=e24] [cursor=pointer]:
+              - /url: /blogs
+          - listitem [ref=e25]:
+            - link "Docs & Support" [ref=e26] [cursor=pointer]:
+              - /url: /support
+          - listitem [ref=e27]:
+            - link "Pricing" [ref=e28] [cursor=pointer]:
+              - /url: /purchase.aspx
+        - list [ref=e29]:
+          - listitem [ref=e30]:
+            - link "Search" [ref=e31] [cursor=pointer]:
+              - /url: /search
+              - img [ref=e32]
+          - listitem [ref=e34]:
+            - link "Shopping cart" [ref=e35] [cursor=pointer]:
+              - /url: https://store.progress.com/shopping-cart
+              - img [ref=e36]
+          - listitem [ref=e38]:
+            - link "Your Account" [ref=e39] [cursor=pointer]:
+              - /url: /account
+              - img [ref=e40]
+          - listitem [ref=e42]:
+            - link "Contact Us" [ref=e43] [cursor=pointer]:
+              - /url: /contact
+              - img [ref=e44]
+          - listitem [ref=e46]:
+            - link "Get A Free Trial" [ref=e47] [cursor=pointer]:
+              - /url: /download
+  - generic [ref=e51]:
+    - generic [ref=e53]:
+      - heading "Oh, no! It seems we've lost this page" [level=1] [ref=e54]:
+        - text: Oh, no!
+        - text: It seems we've lost this page
+      - heading "Things you can try:" [level=4] [ref=e55]
+      - list [ref=e56]:
+        - listitem [ref=e57]:
+          - link "Go back" [ref=e58] [cursor=pointer]:
+            - /url: "#go-back"
+          - text: and try another way
+        - listitem [ref=e59]: Use the navigation above
+        - listitem [ref=e60]: Try the search bar
+        - listitem [ref=e61]:
+          - text: Head to the
+          - link "Homepage" [ref=e62] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e63]:
+          - text: Cheer up and
+          - link "try our products" [ref=e64] [cursor=pointer]:
+            - /url: /download
+          - text: . Some of them are free!
+    - img "ninja-kendoka-error" [ref=e67]
+  - contentinfo [ref=e68]:
+    - generic [ref=e69]:
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - generic [ref=e73]: Complete .NET Toolbox
+            - link "Telerik DevCraft" [ref=e74] [cursor=pointer]:
+              - /url: /devcraft
+          - generic [ref=e75]:
+            - generic [ref=e76]: Complete JavaScript Toolbox
+            - link "Kendo UI" [ref=e77] [cursor=pointer]:
+              - /url: /kendo-ui
+          - generic [ref=e78]:
+            - generic [ref=e79]: Complete AI Toolbox
+            - link "MCP Servers" [ref=e80] [cursor=pointer]:
+              - /url: /mcp-servers
+            - link "AI-Ready Components" [ref=e81] [cursor=pointer]:
+              - /url: /ai-components
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - generic [ref=e85]: Get Products
+            - list [ref=e86]:
+              - listitem [ref=e87]:
+                - link "Free Trials" [ref=e88] [cursor=pointer]:
+                  - /url: /download
+              - listitem [ref=e89]:
+                - link "Pricing" [ref=e90] [cursor=pointer]:
+                  - /url: /purchase.aspx
+          - generic [ref=e91]:
+            - generic [ref=e92]: Resources
+            - list [ref=e93]:
+              - listitem [ref=e94]:
+                - link "Developer Experience Hub" [ref=e95] [cursor=pointer]:
+                  - /url: /developer
+              - listitem [ref=e96]:
+                - link "Demos" [ref=e97] [cursor=pointer]:
+                  - /url: /support/demos
+              - listitem [ref=e98]:
+                - link "Documentation" [ref=e99] [cursor=pointer]:
+                  - /url: /documentation
+              - listitem [ref=e100]:
+                - link "Release History" [ref=e101] [cursor=pointer]:
+                  - /url: /support/whats-new/release-history
+              - listitem [ref=e102]:
+                - link "Forums" [ref=e103] [cursor=pointer]:
+                  - /url: /forums
+              - listitem [ref=e104]:
+                - link "Blogs" [ref=e105] [cursor=pointer]:
+                  - /url: /blogs
+              - listitem [ref=e106]:
+                - link "Webinars" [ref=e107] [cursor=pointer]:
+                  - /url: /webinars
+              - listitem [ref=e108]:
+                - link "Professional Services" [ref=e109] [cursor=pointer]:
+                  - /url: /services
+              - listitem [ref=e110]:
+                - link "Partners" [ref=e111] [cursor=pointer]:
+                  - /url: https://www.progress.com/partners/partner-locator?Products=KendoUI+and+Telerik
+              - listitem [ref=e112]:
+                - link "Virtual Classroom" [ref=e113] [cursor=pointer]:
+                  - /url: /support/video-courses
+              - listitem [ref=e114]:
+                - link "Events" [ref=e115] [cursor=pointer]:
+                  - /url: https://www.progress.com/events
+              - listitem [ref=e116]:
+                - link "FAQs" [ref=e117] [cursor=pointer]:
+                  - /url: /faqs
+          - generic [ref=e118]:
+            - generic [ref=e119]: Recognition
+            - list [ref=e120]:
+              - listitem [ref=e121]:
+                - link "Success Stories" [ref=e122] [cursor=pointer]:
+                  - /url: /about/success-stories
+              - listitem [ref=e123]:
+                - link "Testimonials" [ref=e124] [cursor=pointer]:
+                  - /url: /about/testimonials
+          - generic [ref=e125]:
+            - generic [ref=e126]: Get in touch
+            - list [ref=e127]:
+              - listitem [ref=e128]:
+                - link "Contact Us" [ref=e129] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=e130]:
+                - list [ref=e131]:
+                  - listitem [ref=e132]:
+                    - 'link "USA: +1 888 679 0442" [ref=e133] [cursor=pointer]':
+                      - /url: tel:+18886790442
+                  - listitem [ref=e134]:
+                    - 'link "UK: +44 13 4483 8186" [ref=e135] [cursor=pointer]':
+                      - /url: tel:+441344838186
+                  - listitem [ref=e136]:
+                    - 'link "India: +91 406 9019447" [ref=e137] [cursor=pointer]':
+                      - /url: tel:+914069019447
+                  - listitem [ref=e138]:
+                    - 'link "Bulgaria: +359 2 8099850" [ref=e139] [cursor=pointer]':
+                      - /url: tel:+35928099850
+                  - listitem [ref=e140]:
+                    - 'link "Australia: +61 3 7068 8610" [ref=e141] [cursor=pointer]':
+                      - /url: tel:+61370688610
+              - listitem [ref=e142]:
+                - list [ref=e143]:
+                  - listitem [ref=e144]:
+                    - link "105k+" [ref=e145] [cursor=pointer]:
+                      - /url: https://www.facebook.com/TelerikandKendoUI
+                      - img [ref=e146]
+                      - generic [ref=e148]: 105k+
+                  - listitem [ref=e149]:
+                    - link "50k+" [ref=e150] [cursor=pointer]:
+                      - /url: https://x.com/telerik
+                      - img [ref=e151]
+                      - generic [ref=e153]: 50k+
+                  - listitem [ref=e154]:
+                    - link "17k+" [ref=e155] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/telerik
+                      - img [ref=e156]
+                      - generic [ref=e158]: 17k+
+                  - listitem [ref=e159]:
+                    - link "4k+" [ref=e160] [cursor=pointer]:
+                      - /url: https://www.twitch.tv/codeitlive
+                      - img [ref=e161]
+                      - generic [ref=e163]: 4k+
+                  - listitem [ref=e164]:
+                    - link "14k+" [ref=e165] [cursor=pointer]:
+                      - /url: https://www.youtube.com/c/telerik
+                      - img [ref=e166]
+                      - generic [ref=e168]: 14k+
+                  - listitem [ref=e169]:
+                    - link "GitHub" [ref=e170] [cursor=pointer]:
+                      - /url: https://github.com/telerik
+                      - img [ref=e171]
+                  - listitem [ref=e173]:
+                    - link "Discord" [ref=e174] [cursor=pointer]:
+                      - /url: https://discord.gg/pQXvHhjb7e
+                      - img [ref=e175]
+      - link "Go to Progress.com" [ref=e179] [cursor=pointer]:
+        - /url: https://www.progress.com
+        - img [ref=e180]
+      - generic [ref=e183]:
+        - paragraph [ref=e185]: Telerik and Kendo UI are part of Progress product portfolio. Progress is the leading provider of application development and digital experience technologies.
+        - list [ref=e188]:
+          - listitem [ref=e189]:
+            - link "Company" [ref=e190] [cursor=pointer]:
+              - /url: https://www.progress.com/company
+          - listitem [ref=e191]:
+            - link "Technology" [ref=e192] [cursor=pointer]:
+              - /url: https://www.progress.com/products
+          - listitem [ref=e193]:
+            - link "Awards" [ref=e194] [cursor=pointer]:
+              - /url: https://www.progress.com/company/awards
+          - listitem [ref=e195]:
+            - link "Press Releases" [ref=e196] [cursor=pointer]:
+              - /url: https://investors.progress.com/press-releases
+          - listitem [ref=e197]:
+            - link "Media Coverage" [ref=e198] [cursor=pointer]:
+              - /url: https://www.progress.com/company/press-coverage
+          - listitem [ref=e199]:
+            - link "Careers" [ref=e200] [cursor=pointer]:
+              - /url: https://www.progress.com/company/careers
+          - listitem [ref=e201]:
+            - link "Offices" [ref=e202] [cursor=pointer]:
+              - /url: https://www.progress.com/company/offices
+      - generic [ref=e203]:
+        - generic [ref=e204]:
+          - paragraph [ref=e205]: Copyright © 2026 Progress Software Corporation and/or its subsidiaries or affiliates. All Rights Reserved.
+          - paragraph [ref=e206]:
+            - text: Progress and certain product names used herein are trademarks or registered trademarks of Progress Software Corporation and/or one of its subsidiaries or affiliates in the U.S. and/or other countries. See
+            - link "Trademarks" [ref=e207] [cursor=pointer]:
+              - /url: https://www.progress.com/legal/trademarks
+            - text: for appropriate markings. All rights in any other trademarks contained herein are reserved by their respective owners and their inclusion does not imply an endorsement, affiliation, or sponsorship as between Progress and the respective owners.
+        - generic [ref=e208]:
+          - list [ref=e209]:
+            - listitem [ref=e210]:
+              - link "Terms of Use" [ref=e211] [cursor=pointer]:
+                - /url: /about/terms-of-use
+            - listitem [ref=e212]:
+              - link "Site Feedback" [ref=e213] [cursor=pointer]:
+                - /url: /feedback
+            - listitem [ref=e214]:
+              - link "Privacy Center" [ref=e215] [cursor=pointer]:
+                - /url: https://www.progress.com/legal/privacy-center
+            - listitem [ref=e216]:
+              - link "Trust Center" [ref=e217] [cursor=pointer]:
+                - /url: https://www.progress.com/trust-center
+          - link "Do Not Sell or Share My Personal Information" [ref=e219] [cursor=pointer]:
+            - /url: https://forms.progress.com/ccpa-subscription
+          - paragraph [ref=e220]:
+            - text: Powered by
+            - link "Progress Sitefinity" [ref=e221] [cursor=pointer]:
+              - /url: https://www.progress.com/sitefinity-cms
+  - region "Cookie banner" [ref=e222]:
+    - dialog "Privacy" [ref=e223]:
+      - generic [ref=e225]:
+        - generic [ref=e228]:
+          - text: We use cookies to personalize content and ads, to provide social media features and to analyze our traffic. Some of these cookies also help improve your user experience on our websites, assist with navigation and your ability to provide feedback, and assist with our promotional and marketing efforts. Please read our
+          - link "Cookie Policy" [ref=e229] [cursor=pointer]:
+            - /url: https://www.progress.com/legal/cookie-policy
+          - text: for a more detailed description and click on the settings button to customize how the site uses cookies for you.
+        - generic [ref=e231]:
+          - button "Cookies Settings" [ref=e232] [cursor=pointer]
+          - button "Accept Cookies" [ref=e233] [cursor=pointer]
